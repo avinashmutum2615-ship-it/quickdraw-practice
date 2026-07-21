@@ -1,4 +1,4 @@
-# quickdraw-practice
+# skill introduction
 
 ## My First Pull Request
 
